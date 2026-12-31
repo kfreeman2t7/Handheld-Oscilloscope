@@ -1,0 +1,1338 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "62b2616f-2e4c-43aa-bc43-f83854d406ac")
+	(paper "A4")
+	(lib_symbols
+		(symbol "power:+5V"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#PWR"
+				(at 0 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "+5V"
+				(at 0 3.556 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"+5V\""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "+5V_0_1"
+				(polyline
+					(pts
+						(xy -0.762 1.27) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.54) (xy 0.762 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "+5V_1_1"
+				(pin power_in line
+					(at 0 0 90)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+	)
+	(no_connect
+		(at 220.98 72.39)
+		(uuid "b355d746-ee16-45aa-a9db-03bb37c68888")
+	)
+	(no_connect
+		(at 220.98 67.31)
+		(uuid "f62421dc-f55d-4fed-af3f-d86b76a2a228")
+	)
+	(bus_entry
+		(at 195.58 91.44)
+		(size -2.54 -2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "12ba5fb9-821a-45f1-8d6e-c04cc7e55270")
+	)
+	(bus_entry
+		(at 137.16 91.44)
+		(size -2.54 -2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3489a7e8-19f0-4e95-825c-aab35b14f433")
+	)
+	(bus_entry
+		(at 177.8 91.44)
+		(size -2.54 -2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a5d41f76-9753-4012-b61e-0bdac7f143bd")
+	)
+	(bus_entry
+		(at 156.21 91.44)
+		(size -2.54 -2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b52de8f6-bf77-4776-a290-5e931c80269b")
+	)
+	(bus_entry
+		(at 205.74 91.44)
+		(size 2.54 -2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c1c25ef2-1a94-4d55-9d14-614ea4f0f6ab")
+	)
+	(bus_entry
+		(at 119.38 91.44)
+		(size -2.54 -2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fda7e9ef-4df6-4fa8-a8fb-a6e4b1d2fec1")
+	)
+	(wire
+		(pts
+			(xy 116.84 88.9) (xy 110.49 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0048107d-ea86-4438-8cc8-306296bd6baf")
+	)
+	(wire
+		(pts
+			(xy 153.67 88.9) (xy 151.13 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "07983399-dfb7-4067-b83f-ecef10c53102")
+	)
+	(wire
+		(pts
+			(xy 31.75 76.2) (xy 31.75 100.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0a185345-a8ff-4b2d-bf4b-960065e10e85")
+	)
+	(wire
+		(pts
+			(xy 134.62 88.9) (xy 130.81 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0c83e06c-0e1d-4a89-8857-43ce58f7ab82")
+	)
+	(wire
+		(pts
+			(xy 200.66 72.39) (xy 203.2 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0edd8f39-7207-48ff-be49-6436251a7b2c")
+	)
+	(wire
+		(pts
+			(xy 212.09 88.9) (xy 212.09 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1d9e2f0e-1fb7-476e-ad8a-aa83a893eae7")
+	)
+	(wire
+		(pts
+			(xy 193.04 88.9) (xy 191.77 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "294682a2-ff66-437f-a313-eef046398710")
+	)
+	(wire
+		(pts
+			(xy 151.13 88.9) (xy 151.13 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "408bf12a-f31b-4b1b-9c70-1fa22f69575a")
+	)
+	(wire
+		(pts
+			(xy 180.34 67.31) (xy 182.88 67.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "42198e23-f043-404c-a3bc-fd4db06f00d2")
+	)
+	(wire
+		(pts
+			(xy 160.02 67.31) (xy 162.56 67.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4ed44292-c5bf-450e-8249-529fb7a70086")
+	)
+	(wire
+		(pts
+			(xy 110.49 88.9) (xy 110.49 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "505c7b32-fe6b-4bc6-a9e4-de08e36a12e4")
+	)
+	(wire
+		(pts
+			(xy 180.34 72.39) (xy 182.88 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "531ad93f-52dd-4522-8897-8e7ac0343077")
+	)
+	(wire
+		(pts
+			(xy 139.7 67.31) (xy 142.24 67.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "600891a8-dd21-4d40-b09c-b298701867e7")
+	)
+	(wire
+		(pts
+			(xy 31.75 22.86) (xy 44.45 22.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "738f4961-9b2a-414b-b4d5-544017028563")
+	)
+	(wire
+		(pts
+			(xy 160.02 72.39) (xy 162.56 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7cc6f788-0ad0-43b7-8724-306b2fac135a")
+	)
+	(wire
+		(pts
+			(xy 15.24 72.39) (xy 25.4 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7f0f4aeb-f27f-4567-8028-8746a63151e7")
+	)
+	(wire
+		(pts
+			(xy 191.77 88.9) (xy 191.77 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "95b44942-0a6b-4712-b298-920c458f23af")
+	)
+	(wire
+		(pts
+			(xy 208.28 88.9) (xy 212.09 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "99da5bc8-7bac-4294-805a-ff7bc910e9cc")
+	)
+	(wire
+		(pts
+			(xy 171.45 88.9) (xy 171.45 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9b9cd18d-7c84-4014-bd73-b2fef20c361f")
+	)
+	(wire
+		(pts
+			(xy 130.81 88.9) (xy 130.81 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a25d9026-6baa-413d-8682-0b3c90dfb4d5")
+	)
+	(wire
+		(pts
+			(xy 139.7 72.39) (xy 142.24 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bda9cfb3-2f28-4ad3-b8b8-1769ada932a4")
+	)
+	(wire
+		(pts
+			(xy 119.38 72.39) (xy 121.92 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c3d3d162-517f-41e8-86e1-9978df6394dd")
+	)
+	(bus
+		(pts
+			(xy 113.03 91.44) (xy 214.63 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "db8344ce-80ed-4348-9d50-46a263694f36")
+	)
+	(wire
+		(pts
+			(xy 38.1 72.39) (xy 101.6 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e0a6a369-9bad-49f1-b29f-3c9b0a38dab7")
+	)
+	(wire
+		(pts
+			(xy 200.66 67.31) (xy 203.2 67.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e3055e68-2efc-4e33-a12f-7b135c3a2270")
+	)
+	(wire
+		(pts
+			(xy 119.38 67.31) (xy 121.92 67.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e5571509-aab7-4e6f-9c3c-be6fe8f3c2bd")
+	)
+	(wire
+		(pts
+			(xy 175.26 88.9) (xy 171.45 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f8e046b7-0fee-48ab-bdb9-6c580dc80f9f")
+	)
+	(bus
+		(pts
+			(xy 214.63 91.44) (xy 214.63 118.11)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fd3a55c2-a2b5-4e1c-b608-8859643a6a0b")
+	)
+	(label "V_adc"
+		(at 44.45 22.86 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "1631f904-1d96-4c3d-92b0-4d47e720d1dd")
+	)
+	(label "D_adc[0..5]"
+		(at 214.63 113.03 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "3ba648d5-2845-412c-9cad-b1e3fbe0d81e")
+	)
+	(label "V_adc"
+		(at 15.24 72.39 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "3baad613-81f3-4f84-8a05-92b87e9c4eb7")
+	)
+	(label "D_adc2"
+		(at 171.45 76.2 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "4141dec7-2aa0-4c0b-a52a-1afb859a22a4")
+	)
+	(label "D_adc5"
+		(at 110.49 76.2 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "4e66e9ce-cb7c-4cde-bfaf-26a0aa5d89d5")
+	)
+	(label "D_adc3"
+		(at 151.13 76.2 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "513384bb-5d89-4237-bb36-905554286b6d")
+	)
+	(label "D_adc1"
+		(at 191.77 76.2 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "8c9c8052-6c53-4943-8092-88cf17f281d5")
+	)
+	(label "D_adc0"
+		(at 212.09 76.2 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "b242e741-f9c5-4424-b52f-baa89bf046f3")
+	)
+	(label "D_adc4"
+		(at 130.81 76.2 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "cc400e9e-2c24-4b12-aae6-f5d69617f74a")
+	)
+	(hierarchical_label "D_adc[0..5]"
+		(shape output)
+		(at 214.63 118.11 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "ba672d73-dcc5-41c3-8214-4bfe4ff27255")
+	)
+	(hierarchical_label "CLK"
+		(shape input)
+		(at 31.75 100.33 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "e5fec016-15c5-4cef-bcbb-28403f4142a7")
+	)
+	(hierarchical_label "V_adc"
+		(shape input)
+		(at 31.75 22.86 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "fb4b61d5-4458-475c-bce3-b08309a10d0f")
+	)
+	(symbol
+		(lib_id "power:+5V")
+		(at 101.6 67.31 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f33e5f42-6185-441e-9999-ee6ee8674c77")
+		(property "Reference" "#PWR0105"
+			(at 105.41 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+5V"
+			(at 97.79 67.3099 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 101.6 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 101.6 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
+			(at 101.6 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "40318992-65da-43a5-a173-d9e48c2e3429")
+		)
+		(instances
+			(project "mini_oscilliscope"
+				(path "/582b9e5c-339b-4128-83fd-9b9cb92adfe3/2c7efbd9-ba25-4a4a-8800-84e61401eb3d"
+					(reference "#PWR0105")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(sheet
+		(at 162.56 63.5)
+		(size 17.78 12.7)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "409a0588-6994-4513-aa4d-05f279f64635")
+		(property "Sheetname" "adc pipeline stage3"
+			(at 162.56 62.7884 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "adc_pipeline_stage.kicad_sch"
+			(at 162.56 76.7846 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.508 0.508)
+				)
+				(justify left top)
+			)
+		)
+		(pin "Dout" output
+			(at 171.45 76.2 270)
+			(uuid "76918108-c39f-495e-a000-05fc75e387f6")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "Vdiff" output
+			(at 180.34 72.39 0)
+			(uuid "3b69d10c-2f0d-4d63-9e95-d5fbe3231a11")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "Vin" input
+			(at 162.56 72.39 180)
+			(uuid "04645b99-bec5-4c7e-984b-7abcf2df15ac")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "Vref_in" input
+			(at 162.56 67.31 180)
+			(uuid "f82c698f-d469-433e-b986-a2ad63f16404")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "Vref_out" output
+			(at 180.34 67.31 0)
+			(uuid "338bf313-f580-4171-accf-6c436f71f37a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "mini_oscilliscope"
+				(path "/582b9e5c-339b-4128-83fd-9b9cb92adfe3/2c7efbd9-ba25-4a4a-8800-84e61401eb3d"
+					(page "10")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 25.4 68.58)
+		(size 12.7 7.62)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "4bdb35e0-9459-47f3-aae3-a26a95f91074")
+		(property "Sheetname" "adc sampler1"
+			(at 25.4 67.8684 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "adc_sample.kicad_sch"
+			(at 25.4 76.7846 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "Vin" input
+			(at 25.4 72.39 180)
+			(uuid "f58d13e4-b771-4863-b520-1e8ae141bfb4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "Vout" output
+			(at 38.1 72.39 0)
+			(uuid "49289b7f-5a30-4909-84ea-1ad7835f33f9")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "DHold" input
+			(at 31.75 76.2 270)
+			(uuid "d886ade2-7ee3-4ab2-a9f4-4e48c97c0504")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "mini_oscilliscope"
+				(path "/582b9e5c-339b-4128-83fd-9b9cb92adfe3/2c7efbd9-ba25-4a4a-8800-84e61401eb3d"
+					(page "8")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 182.88 63.5)
+		(size 17.78 12.7)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "9b23bd69-4303-487e-9075-bcd9fba919b2")
+		(property "Sheetname" "adc pipeline stage4"
+			(at 182.88 62.7884 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "adc_pipeline_stage.kicad_sch"
+			(at 182.88 76.7846 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.508 0.508)
+				)
+				(justify left top)
+			)
+		)
+		(pin "Dout" output
+			(at 191.77 76.2 270)
+			(uuid "4f61c2fa-78a6-4857-9928-9d181865bfd8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "Vdiff" output
+			(at 200.66 72.39 0)
+			(uuid "af98037f-b02b-41a0-9896-1bd34c257542")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "Vin" input
+			(at 182.88 72.39 180)
+			(uuid "d9d2f4d1-903e-44ff-bc63-34c8854445d7")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "Vref_in" input
+			(at 182.88 67.31 180)
+			(uuid "d43f4026-940a-4ec7-81b3-de258edbf758")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "Vref_out" output
+			(at 200.66 67.31 0)
+			(uuid "91c5134b-2c4f-4fd5-8ff5-af75a9f7c0e7")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "mini_oscilliscope"
+				(path "/582b9e5c-339b-4128-83fd-9b9cb92adfe3/2c7efbd9-ba25-4a4a-8800-84e61401eb3d"
+					(page "11")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 142.24 63.5)
+		(size 17.78 12.7)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "9f35b501-70d3-4fe6-81df-484044d3ac6e")
+		(property "Sheetname" "adc pipeline stage2"
+			(at 142.24 62.7884 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "adc_pipeline_stage.kicad_sch"
+			(at 142.24 76.7846 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.508 0.508)
+				)
+				(justify left top)
+			)
+		)
+		(pin "Dout" output
+			(at 151.13 76.2 270)
+			(uuid "f2a2609f-fd18-4d1c-a687-a49dec22f270")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "Vdiff" output
+			(at 160.02 72.39 0)
+			(uuid "1cb06c4a-ef65-4beb-a7a2-403ee3d5e1af")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "Vin" input
+			(at 142.24 72.39 180)
+			(uuid "d453597e-93b1-4da6-8a30-c37cfa1a2473")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "Vref_in" input
+			(at 142.24 67.31 180)
+			(uuid "e3f73a11-6f92-4bf5-b262-4b06dc53eb39")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "Vref_out" output
+			(at 160.02 67.31 0)
+			(uuid "4d12681b-481e-4521-bd57-14a173b0d133")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "mini_oscilliscope"
+				(path "/582b9e5c-339b-4128-83fd-9b9cb92adfe3/2c7efbd9-ba25-4a4a-8800-84e61401eb3d"
+					(page "9")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 101.6 63.5)
+		(size 17.78 12.7)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "cec70df6-6b5a-4005-9ef9-fe905b0274dd")
+		(property "Sheetname" "adc pipeline stage"
+			(at 101.6 62.7884 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "adc_pipeline_stage.kicad_sch"
+			(at 101.6 76.7846 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.508 0.508)
+				)
+				(justify left top)
+			)
+		)
+		(pin "Dout" output
+			(at 110.49 76.2 270)
+			(uuid "198f7360-be82-41cf-94d1-07fb29bc9847")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "Vdiff" output
+			(at 119.38 72.39 0)
+			(uuid "b4385817-1efe-4a92-b705-6ae4f6c19340")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "Vin" input
+			(at 101.6 72.39 180)
+			(uuid "79e60297-b92b-42c1-bad3-c112e8cf903a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "Vref_in" input
+			(at 101.6 67.31 180)
+			(uuid "3e2654c8-dcdb-458e-bb15-8c7bf9e89555")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "Vref_out" output
+			(at 119.38 67.31 0)
+			(uuid "d1618faf-7d05-45c7-bf1e-c65b726e40a6")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "mini_oscilliscope"
+				(path "/582b9e5c-339b-4128-83fd-9b9cb92adfe3/2c7efbd9-ba25-4a4a-8800-84e61401eb3d"
+					(page "6")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 121.92 63.5)
+		(size 17.78 12.7)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "db76c415-bdab-4d6b-8c0e-31795801c595")
+		(property "Sheetname" "adc pipeline stage1"
+			(at 121.92 62.7884 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "adc_pipeline_stage.kicad_sch"
+			(at 121.92 76.7846 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.508 0.508)
+				)
+				(justify left top)
+			)
+		)
+		(pin "Dout" output
+			(at 130.81 76.2 270)
+			(uuid "a6c09f5d-dc32-401c-9328-17b2b66e0417")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "Vdiff" output
+			(at 139.7 72.39 0)
+			(uuid "24a1e553-8b71-4f52-b5da-dce30f61c194")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "Vin" input
+			(at 121.92 72.39 180)
+			(uuid "138876c7-9f9a-46cd-a0e2-b2a33e2ab2db")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "Vref_in" input
+			(at 121.92 67.31 180)
+			(uuid "7ce5d16b-2c77-4511-8de5-e0d2bdd4ca2a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "Vref_out" output
+			(at 139.7 67.31 0)
+			(uuid "13c7892d-551f-41f3-8fb9-127092d5ec22")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "mini_oscilliscope"
+				(path "/582b9e5c-339b-4128-83fd-9b9cb92adfe3/2c7efbd9-ba25-4a4a-8800-84e61401eb3d"
+					(page "7")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 203.2 63.5)
+		(size 17.78 12.7)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "f85ddee5-ba1b-45a1-a073-fbfb381a4070")
+		(property "Sheetname" "adc pipeline stage5"
+			(at 203.2 62.7884 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "adc_pipeline_stage.kicad_sch"
+			(at 203.2 76.7846 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.508 0.508)
+				)
+				(justify left top)
+			)
+		)
+		(pin "Dout" output
+			(at 212.09 76.2 270)
+			(uuid "14115f5f-f6cc-42d7-ad9b-42a2f42178ad")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "Vdiff" output
+			(at 220.98 72.39 0)
+			(uuid "a04e8381-c5c2-4660-b1ce-dd3e61f9afc5")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "Vin" input
+			(at 203.2 72.39 180)
+			(uuid "20cb5e3b-f241-4459-85bb-8c71f1184d56")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "Vref_in" input
+			(at 203.2 67.31 180)
+			(uuid "d202fe6d-39ff-4c08-9b85-4d0ec1141b0f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "Vref_out" output
+			(at 220.98 67.31 0)
+			(uuid "fa03a060-50bb-4c8a-b3bc-e63d2dae8a87")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "mini_oscilliscope"
+				(path "/582b9e5c-339b-4128-83fd-9b9cb92adfe3/2c7efbd9-ba25-4a4a-8800-84e61401eb3d"
+					(page "12")
+				)
+			)
+		)
+	)
+)

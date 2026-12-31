@@ -1,0 +1,218 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "582b9e5c-339b-4128-83fd-9b9cb92adfe3")
+	(paper "A4")
+	(lib_symbols)
+	(sheet
+		(at 109.22 33.02)
+		(size 67.31 34.29)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "2c7efbd9-ba25-4a4a-8800-84e61401eb3d")
+		(property "Sheetname" "adc"
+			(at 109.22 32.3084 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "fpga_adc.kicad_sch"
+			(at 109.22 67.8946 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "mini_oscilliscope"
+				(path "/582b9e5c-339b-4128-83fd-9b9cb92adfe3"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 25.4 85.09)
+		(size 62.23 31.75)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "691127ca-f375-4b3b-b017-43b2243ca89d")
+		(property "Sheetname" "power_supply"
+			(at 25.4 84.3784 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "power_supply.kicad_sch"
+			(at 25.4 117.4246 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "mini_oscilliscope"
+				(path "/582b9e5c-339b-4128-83fd-9b9cb92adfe3"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 198.12 33.02)
+		(size 69.85 34.29)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "deb375af-a89c-4ce5-9a9d-d50ed03abe28")
+		(property "Sheetname" "waveform_display"
+			(at 198.12 32.3084 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "display.kicad_sch"
+			(at 198.12 67.8946 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "mini_oscilliscope"
+				(path "/582b9e5c-339b-4128-83fd-9b9cb92adfe3"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 25.4 30.48)
+		(size 62.23 35.56)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "f4d7f0c4-25b8-43bb-b61c-c94dc75666a8")
+		(property "Sheetname" "AFE"
+			(at 25.4 29.7684 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "untitled.kicad_sch"
+			(at 25.4 66.6246 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "V_adc" output
+			(at 87.63 49.53 0)
+			(uuid "295f61b8-d64e-4b39-8206-9f7dff3caef5")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "V_in" input
+			(at 25.4 49.53 180)
+			(uuid "f94e14a1-f85a-447a-b8a2-5e4d1c4cd836")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "mini_oscilliscope"
+				(path "/582b9e5c-339b-4128-83fd-9b9cb92adfe3"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)
